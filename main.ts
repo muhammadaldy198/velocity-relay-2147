@@ -8,7 +8,8 @@
 // give-back, velocity decay and time. A hard drawdown brake
 // flattens the book far under the 50% guardrail. Dev rank is weak
 // evidence for an unseen window; the brake, the flow gate and the
-// decay exit are the protection.
+// decay exit are the protection. Dev here: +1.93 SOL at cap 99bps,
+// against +1.63 at cap 90, so the cap sizing stays.
 import { runBot } from './vendor/makefun-bot.ts';
 import type { Batch, BotState, OrderInput } from './vendor/makefun-bot.ts';
 
